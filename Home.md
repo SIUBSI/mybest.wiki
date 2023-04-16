@@ -1,1 +1,1 @@
-Welcome to the mybest wiki!
+Petunjuk cara menggunakan MyBest
