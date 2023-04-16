@@ -1,3 +1,3 @@
 Petunjuk cara menggunakan MyBest
 
-Pergi ke Pages pada bagian sebelah kanan (dalam tampilan desktop) atau pada persis dibawah, disana terdapat penjelasan dengan 2 versi tampilan device.
+Pergi ke Pages pada bagian sebelah kanan (padatampilan desktop) atau pada persis dibawah (pada tampilan mobile), disana terdapat penjelasan dengan 2 versi tampilan device.
