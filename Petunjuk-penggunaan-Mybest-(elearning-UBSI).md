@@ -1,6 +1,4 @@
-# Cara menggunakan MyBest
-
-## Untuk tampilan **Mobile** :
+## Tampilan **Mobile** :
 
 ### Tahap Konfigurasi Akun (Mobile)
 
