@@ -1,1 +1,1 @@
-©2023 - Reighpuy
+Petunjuk cara menggunakan MyBest - ©2023 Reighpuy
