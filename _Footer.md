@@ -1,1 +1,1 @@
-Petunjuk cara menggunakan MyBest - ©2023 Reighpuy
+Artikel mengenai MyBest atau E-learning pada Universitas Bina Sarana Informatika - ©2023 Reighpuy
