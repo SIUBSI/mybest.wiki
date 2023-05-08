@@ -24,7 +24,7 @@ Untuk kolom `Current Password` bisa kalian isikan dengan Password defaultnya yan
 
 Kami anggap kalian sudah melakukan langkah itu dengan benar dan langsung saja kita masuk ke pembahasan apa dan bagaimana cara kerja fiturnya.
 
-### Fitur: Jadwal Perkuliahan (Desktop)
+#### Fitur: Jadwal Perkuliahan (Desktop)
 
 Pada submenu jadwal perkuliah menampilkan seluruh jadwal kuliah pada semester tersebut. Pada saat mengakses MyBest diluar jam kuliah maka panel mata kuliah bewarna `merah` dan tidak terdapat tombol masuk kelas, bila mengakses disaat jam kuliah panel mata kuliah berwarna `hijau` dan terdapat tombol masuk kelas.
 
@@ -72,7 +72,7 @@ Jika dosen sudah mengunggah tugas, maka akan terdapat tombol `Kerjakan Tugas` un
 
 ![Data Nilai Tugas](https://media.discordapp.net/attachments/1017258633513422859/1017274125603045386/Screenshot_15.png?width=1440&height=134)
 
-### Fitur: Browser Sessions (Desktop)
+#### Fitur: Browser Sessions (Desktop)
 
 `Session adalah` sebuah cara untuk menyimpan data kedalam server yang bisa digunakan diberbagai halaman dan sifatnya sementara, jika kalian keluar dari browser dan mencoba masuk kembali kedalam aplikasi tersebut maka Session yang telah dibuat sebelumnya `akan terhapus`.
 
