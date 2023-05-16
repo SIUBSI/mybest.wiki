@@ -19,7 +19,8 @@ Setelah berhasil masuk dan berada di halaman beranda, silahkan ke menu `Info Aka
 
 Mengalami kendala ketika melakukan Ujian melalui Situs http://ujiankampus.bsi.ac.id/
 
-Solusi dari kendala tersebut adalah melakukan laporan atau komplain, Cara melakukan komplain adalah sebagai berikut :
+Solusi dari kendala tersebut adalah melakukan laporan atau komplain.
+Cara melakukan komplain adalah sebagai berikut :
 
 1. Kunjungi http://students.bsi.ac.id/mahasiswa/login_akd.aspx dan Login;
 2. Temukan menu ini untuk menuju ke halaman Komplain Ujian :
@@ -30,4 +31,14 @@ Solusi dari kendala tersebut adalah melakukan laporan atau komplain, Cara melaku
 
 ![image](https://github.com/SIUBSI/mybest/assets/39878411/d64f7973-3777-4ec6-ada9-2a95cab166bf)
 
-**Catatan**: `Pada form ini, anda hanya bisa melakukan komplain pada Ujian Online saja.`
+4. Ini daftar kasus yang tersedia pada field `Komplain`
+
+![image](https://github.com/SIUBSI/mybest/assets/39878411/f610f03b-0288-4259-b73c-b0f858fe5de1)
+
+5. Untuk field `Link Bukti`, Pastikan disimpan terlebih dahulu ke [Google Drive](https://www.google.com/intl/en-US/drive/), dan pastikan file attachment yang sudah di unggah ke Google Drive, Ubah Visibility URL-nya seperti gambar dibawah :
+
+![image](https://github.com/SIUBSI/mybest/assets/39878411/bbd1c9b4-ab24-40ca-ba29-d0cac8b70ccf)
+
+6. Jika semua field sudah terisi, aktifkan centang pada kolom paling kanan, lalu klik `Update` untuk melakukan submit.
+
+**Catatan**: `Pada form ini, anda hanya dapat melakukan komplain pada Ujian Online saja.`
