@@ -17,7 +17,7 @@ Setelah berhasil masuk dan berada di halaman beranda, silahkan ke menu `Info Aka
 
 ### Kendala #2
 
-Mengalami kendala ketika melakukan Ujian melalui Situs http://ujiankampus.bsi.ac.id/ ?
+Mengalami kendala ketika melakukan Ujian online melalui situs http://ujiankampus.bsi.ac.id/ ?
 
 Solusi dari kendala tersebut adalah melakukan `laporan` atau `komplain`, Cara melakukan komplain adalah sebagai berikut :
 
@@ -26,11 +26,11 @@ Solusi dari kendala tersebut adalah melakukan `laporan` atau `komplain`, Cara me
 
 ![image](https://github.com/SIUBSI/mybest/assets/39878411/d84f9b1d-c1d1-40d6-96fe-05e4c2f8b33e)
 
-3. Tampilan halaman Komplain :
+3. Tampilan form Komplain :
 
 ![image](https://github.com/SIUBSI/mybest/assets/39878411/d64f7973-3777-4ec6-ada9-2a95cab166bf)
 
-4. Ini daftar kasus yang tersedia pada field `Komplain`
+4. Ini daftar kasus yang tersedia pada field `Komplain` yang bisa anda sesuaikan
 
 ![image](https://github.com/SIUBSI/mybest/assets/39878411/f610f03b-0288-4259-b73c-b0f858fe5de1)
 
@@ -39,5 +39,8 @@ Solusi dari kendala tersebut adalah melakukan `laporan` atau `komplain`, Cara me
 ![image](https://github.com/SIUBSI/mybest/assets/39878411/bbd1c9b4-ab24-40ca-ba29-d0cac8b70ccf)
 
 6. Jika semua field sudah terisi, aktifkan centang pada kolom paling kanan, lalu klik `Update` untuk melakukan submit.
+
+![image](https://github.com/SIUBSI/mybest/assets/39878411/a1d10a6e-a486-43e0-a461-2cd48619db58)
+
 
 **Catatan**: `Pada form ini, anda hanya dapat melakukan komplain pada Ujian Online saja.`
