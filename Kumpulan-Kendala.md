@@ -17,13 +17,12 @@ Setelah berhasil masuk dan berada di halaman beranda, silahkan ke menu `Info Aka
 
 ### Kendala #2
 
-Mengalami kendala ketika melakukan Ujian melalui Situs http://ujiankampus.bsi.ac.id/
+Mengalami kendala ketika melakukan Ujian melalui Situs http://ujiankampus.bsi.ac.id/ ?
 
-Solusi dari kendala tersebut adalah melakukan laporan atau komplain.
-Cara melakukan komplain adalah sebagai berikut :
+Solusi dari kendala tersebut adalah melakukan `laporan` atau `komplain`, Cara melakukan komplain adalah sebagai berikut :
 
-1. Kunjungi http://students.bsi.ac.id/mahasiswa/login_akd.aspx dan Login;
-2. Temukan menu ini untuk menuju ke halaman Komplain Ujian :
+1. Kunjungi http://students.bsi.ac.id/mahasiswa/login_akd.aspx dan Login.
+2. Pergi ke link ini untuk menuju ke halaman Komplain Ujian :
 
 ![image](https://github.com/SIUBSI/mybest/assets/39878411/d84f9b1d-c1d1-40d6-96fe-05e4c2f8b33e)
 
