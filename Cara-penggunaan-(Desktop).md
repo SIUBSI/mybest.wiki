@@ -28,11 +28,12 @@ Kami anggap kalian sudah melakukan langkah itu dengan benar dan langsung saja ki
 
 Pada submenu jadwal perkuliah menampilkan seluruh jadwal kuliah pada semester tersebut. Pada saat mengakses MyBest diluar jam kuliah maka panel mata kuliah bewarna `merah` dan tidak terdapat tombol masuk kelas, bila mengakses disaat jam kuliah panel mata kuliah berwarna `hijau` dan terdapat tombol masuk kelas.
 
-![Preview Card Matkul](https://media.discordapp.net/attachments/987032271569698866/1029040424947556412/unknown.png?width=1440&height=338)
+![Jadwal Perkuliahan](https://github.com/SIUBSI/mybest/assets/39878411/9fa02dd2-c713-4952-b77a-198d2ebf7820)
 
 Jika tombol `Masuk kelas` kalian klik, maka akan diarahkan ke halaman seperti ini
 
-![Halaman Masuk Kelas](https://media.discordapp.net/attachments/987032271569698866/1029040533173178489/unknown.png?width=1440&height=480)
+![Halaman Masuk Kelas](https://github.com/SIUBSI/mybest/assets/39878411/a0d38a8c-b08b-4b98-ad38-021a6f360857)
+
 
 Perhatikan tombol diujung atas kanan, jika jam kuliah dimulai, maka tombolnya akan berubah menjadi `Absen Masuk` disertai dengan kolom komentar diatasnya, intinya di halaman `Masuk kelas` ini kita bisa melakukan absen masuk kelas dan juga bisa merekap absensi.
 
@@ -42,7 +43,7 @@ Pada panel Mata kuliah (disebelah kanan tombol Masuk kelas) terdapat 3 tombol, d
 * `Ruang Materi`
 * `Ruang Tugas`
 
-![penjelasan tombol](https://media.discordapp.net/attachments/987032271569698866/1029039531137191956/unknown.png)
+![penjelasan tombol](https://github.com/SIUBSI/mybest/assets/39878411/6f05d573-e2f1-4c5b-9a5b-91bdbc63fd52)
 
 `Ruang diskusi` digunakan oleh mahasiswa untuk berdiskusi materi perkuliahan pada pertemuan tersebut
 
